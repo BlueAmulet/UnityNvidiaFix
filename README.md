@@ -12,6 +12,10 @@ Run `build.sh`
 Copy `Unity_fixed` back to `~/Unity/Hub/Editor/2022.3.22f1/Editor`, replacing the original file  
 The Unity editor should no longer crash.
 
+## Caveats
+The `.eh_frame` and `.gcc_except_table` sections have not been modified and continue to have old data for the old functions.  
+Exception handling for the custom functions is currently broken, but does not seem to matter in practice.
+
 ## Details
 The following functions were extracted from Unity 2022.3.40f1:  
 ```
